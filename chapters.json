@@ -1,0 +1,257 @@
+[
+  {
+    "title": "1. A Dialogue on the Book",
+    "file": "chapters/01-a-dialogue-on-the-book.md",
+    "part": "Orientation"
+  },
+  {
+    "title": "2. Introduction to Operating Systems",
+    "file": "chapters/02-introduction-to-operating-systems.md",
+    "part": "Orientation"
+  },
+  {
+    "title": "3. A Dialogue on Virtualization",
+    "file": "chapters/03-a-dialogue-on-virtualization.md",
+    "part": "Virtualization"
+  },
+  {
+    "title": "4. The Abstraction: The Process",
+    "file": "chapters/04-the-abstraction-the-process.md",
+    "part": "Virtualization"
+  },
+  {
+    "title": "5. Interlude: Process API",
+    "file": "chapters/05-interlude-process-api.md",
+    "part": "Virtualization"
+  },
+  {
+    "title": "6. Mechanism: Limited Direct Execution",
+    "file": "chapters/06-mechanism-limited-direct-execution.md",
+    "part": "Virtualization"
+  },
+  {
+    "title": "7. Scheduling: Introduction",
+    "file": "chapters/07-scheduling-introduction.md",
+    "part": "Virtualization"
+  },
+  {
+    "title": "8. Scheduling: The Multi-Level Feedback Queue",
+    "file": "chapters/08-scheduling-the-multi-level-feedback-queue.md",
+    "part": "Virtualization"
+  },
+  {
+    "title": "9. Scheduling: Proportional Share",
+    "file": "chapters/09-scheduling-proportional-share.md",
+    "part": "Virtualization"
+  },
+  {
+    "title": "10. Multiprocessor Scheduling",
+    "file": "chapters/10-multiprocessor-scheduling.md",
+    "part": "Virtualization"
+  },
+  {
+    "title": "11. Summary Dialogue on CPU Virtualization",
+    "file": "chapters/11-summary-dialogue-on-cpu-virtualization.md",
+    "part": "Virtualization"
+  },
+  {
+    "title": "12. A Dialogue on Memory Virtualization",
+    "file": "chapters/12-a-dialogue-on-memory-virtualization.md",
+    "part": "Virtualization"
+  },
+  {
+    "title": "13. The Abstraction: Address Spaces",
+    "file": "chapters/13-the-abstraction-address-spaces.md",
+    "part": "Virtualization"
+  },
+  {
+    "title": "14. Interlude: Memory API",
+    "file": "chapters/14-interlude-memory-api.md",
+    "part": "Virtualization"
+  },
+  {
+    "title": "15. Mechanism: Address Translation",
+    "file": "chapters/15-mechanism-address-translation.md",
+    "part": "Virtualization"
+  },
+  {
+    "title": "16. Segmentation",
+    "file": "chapters/16-segmentation.md",
+    "part": "Virtualization"
+  },
+  {
+    "title": "17. Free-Space Management",
+    "file": "chapters/17-free-space-management.md",
+    "part": "Virtualization"
+  },
+  {
+    "title": "18. Paging: Introduction",
+    "file": "chapters/18-paging-introduction.md",
+    "part": "Virtualization"
+  },
+  {
+    "title": "19. Paging: Faster Translations (TLBs)",
+    "file": "chapters/19-paging-faster-translations-tlbs.md",
+    "part": "Virtualization"
+  },
+  {
+    "title": "20. Paging: Smaller Tables",
+    "file": "chapters/20-paging-smaller-tables.md",
+    "part": "Virtualization"
+  },
+  {
+    "title": "21. Beyond Physical Memory: Mechanisms",
+    "file": "chapters/21-beyond-physical-memory-mechanisms.md",
+    "part": "Virtualization"
+  },
+  {
+    "title": "22. Beyond Physical Memory: Policies",
+    "file": "chapters/22-beyond-physical-memory-policies.md",
+    "part": "Virtualization"
+  },
+  {
+    "title": "23. Complete Virtual Memory Systems",
+    "file": "chapters/23-complete-virtual-memory-systems.md",
+    "part": "Virtualization"
+  },
+  {
+    "title": "24. Summary Dialogue on Memory Virtualization",
+    "file": "chapters/24-summary-dialogue-on-memory-virtualization.md",
+    "part": "Virtualization"
+  },
+  {
+    "title": "25. A Dialogue on Concurrency",
+    "file": "chapters/25-a-dialogue-on-concurrency.md",
+    "part": "Concurrency"
+  },
+  {
+    "title": "26. Concurrency: An Introduction",
+    "file": "chapters/26-concurrency-an-introduction.md",
+    "part": "Concurrency"
+  },
+  {
+    "title": "27. Interlude: Thread API",
+    "file": "chapters/27-interlude-thread-api.md",
+    "part": "Concurrency"
+  },
+  {
+    "title": "28. Locks",
+    "file": "chapters/28-locks.md",
+    "part": "Concurrency"
+  },
+  {
+    "title": "29. Lock-based Concurrent Data Structures",
+    "file": "chapters/29-lock-based-concurrent-data-structures.md",
+    "part": "Concurrency"
+  },
+  {
+    "title": "30. Condition Variables",
+    "file": "chapters/30-condition-variables.md",
+    "part": "Concurrency"
+  },
+  {
+    "title": "31. Semaphores",
+    "file": "chapters/31-semaphores.md",
+    "part": "Concurrency"
+  },
+  {
+    "title": "32. Common Concurrency Problems",
+    "file": "chapters/32-common-concurrency-problems.md",
+    "part": "Concurrency"
+  },
+  {
+    "title": "33. Event-based Concurrency",
+    "file": "chapters/33-event-based-concurrency.md",
+    "part": "Concurrency"
+  },
+  {
+    "title": "34. Summary Dialogue on Concurrency",
+    "file": "chapters/34-summary-dialogue-on-concurrency.md",
+    "part": "Concurrency"
+  },
+  {
+    "title": "35. A Dialogue on Persistence",
+    "file": "chapters/35-a-dialogue-on-persistence.md",
+    "part": "Persistence"
+  },
+  {
+    "title": "36. I/O Devices",
+    "file": "chapters/36-i-o-devices.md",
+    "part": "Persistence"
+  },
+  {
+    "title": "37. Hard Disk Drives",
+    "file": "chapters/37-hard-disk-drives.md",
+    "part": "Persistence"
+  },
+  {
+    "title": "38. Redundant Arrays of Inexpensive Disks (RAIDs)",
+    "file": "chapters/38-redundant-disk-arrays-raid.md",
+    "part": "Persistence"
+  },
+  {
+    "title": "39. Interlude: Files and Directories",
+    "file": "chapters/39-interlude-files-and-directories.md",
+    "part": "Persistence"
+  },
+  {
+    "title": "40. File System Implementation",
+    "file": "chapters/40-file-system-implementation.md",
+    "part": "Persistence"
+  },
+  {
+    "title": "41. Locality and The Fast File System",
+    "file": "chapters/41-locality-and-the-fast-file-system.md",
+    "part": "Persistence"
+  },
+  {
+    "title": "42. Crash Consistency: FSCK and Journaling",
+    "file": "chapters/42-crash-consistency-fsck-and-journaling.md",
+    "part": "Persistence"
+  },
+  {
+    "title": "43. Log-structured File Systems",
+    "file": "chapters/43-log-structured-file-systems.md",
+    "part": "Persistence"
+  },
+  {
+    "title": "44. Flash-based SSDs",
+    "file": "chapters/44-flash-based-ssds.md",
+    "part": "Persistence"
+  },
+  {
+    "title": "45. Data Integrity and Protection",
+    "file": "chapters/45-data-integrity-and-protection.md",
+    "part": "Persistence"
+  },
+  {
+    "title": "46. Summary Dialogue on Persistence",
+    "file": "chapters/46-summary-dialogue-on-persistence.md",
+    "part": "Persistence"
+  },
+  {
+    "title": "47. A Dialogue on Distribution",
+    "file": "chapters/47-a-dialogue-on-distribution.md",
+    "part": "Distribution"
+  },
+  {
+    "title": "48. Distributed Systems",
+    "file": "chapters/48-distributed-systems.md",
+    "part": "Distribution"
+  },
+  {
+    "title": "49. Sun’s Network File System (NFS)",
+    "file": "chapters/49-sun-s-network-file-system-nfs.md",
+    "part": "Distribution"
+  },
+  {
+    "title": "50. The Andrew File System (AFS)",
+    "file": "chapters/50-the-andrew-file-system-afs.md",
+    "part": "Distribution"
+  },
+  {
+    "title": "51. Summary Dialogue on Distribution",
+    "file": "chapters/51-summary-dialogue-on-distribution.md",
+    "part": "Distribution"
+  }
+]
